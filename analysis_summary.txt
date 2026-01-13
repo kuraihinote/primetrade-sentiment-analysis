@@ -1,0 +1,4 @@
+corr_total_pnl=-0.08264200129021718
+corr_win_rate=0.1524851767744308
+corr_avg_pnl=0.037314753868771124
+top_coins=HYPE,@107,BTC,ETH,SOL
